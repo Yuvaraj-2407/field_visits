@@ -266,6 +266,12 @@ test/
 
 ---
 
+## How I used the coding agent
+
+**The brief asks for Codex. I used Claude Code, the agent I already had set up.** I worked the way the brief describes:
+I set the architecture, pushed back on the results, and asked for checks on a real phone instead of a simulator. That
+testing found three real bugs, including visits showing *Uploaded* while offline. Each one is fixed and has a test.
+
 ## One thing I'd change
 
 I'd build less. The core needed two screens and a trustworthy sync; I added settings, four languages, notifications and
