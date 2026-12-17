@@ -1,0 +1,11 @@
+<!-- Status bar icon: Android tints it, so it must be a plain one-colour shape. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M12,2C8.13,2 5,5.13 5,9c0,5.25 7,13 7,13s7,-7.75 7,-13c0,-3.87 -3.13,-7 -7,-7zM10.8,12.2L7.9,9.3l1.1,-1.1 1.8,1.8 4.2,-4.2 1.1,1.1z" />
+</vector>

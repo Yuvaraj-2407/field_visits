@@ -1,0 +1,90 @@
+name: field_visits
+description: Offline-first field visit logger. Log shop visits with no signal; they sync when the network returns.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+
+  # Dependency injection
+  get_it: ^8.0.3
+
+  # Local storage (no code generation: plain maps, so `flutter run` is all you need)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Network status, to sync the moment signal returns
+  connectivity_plus: ^6.1.4
+
+  uuid: ^4.5.1
+
+  # Local notifications: daily reminders, "remind me tomorrow", upload alerts
+  flutter_local_notifications: ^23.0.3
+  timezone: ^0.11.0
+  # Runtime notification permission (Android 13+, iOS), incl. "open settings"
+  permission_handler: ^13.0.2
+
+  # Shop-front photo: camera / gallery, saved as files on the device
+  image_picker: ^1.2.4
+  path_provider: ^2.1.5
+
+  # App version on the Settings screen
+  package_info_plus: ^10.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bloc_test: ^10.0.0
+  flutter_lints: ^5.0.0
+  # Branding generators (run once, see README → Branding)
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.8
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/mock_api/
+
+# ── Branding ──────────────────────────────────────────────────────────
+# App icon for every platform:   dart run flutter_launcher_icons
+flutter_launcher_icons:
+  image_path: assets/branding/app_icon.png
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  adaptive_icon_background: assets/branding/app_icon_background.png
+  adaptive_icon_foreground: assets/branding/app_icon_foreground.png
+  web:
+    generate: true
+    image_path: assets/branding/app_icon.png
+    background_color: "#4F46E5"
+    theme_color: "#4F46E5"
+  windows:
+    generate: true
+    image_path: assets/branding/app_icon_rounded.png
+    icon_size: 256
+  macos:
+    generate: true
+    image_path: assets/branding/app_icon_rounded.png
+
+# Native launch screen (shown before Flutter starts):   dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#F6F7FB"
+  color_dark: "#0F1117"
+  image: assets/branding/splash_logo.png
+  android_12:
+    image: assets/branding/splash_android12.png
+    color: "#F6F7FB"
+    color_dark: "#0F1117"
+  web: true
